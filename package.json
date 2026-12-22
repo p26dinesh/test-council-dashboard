@@ -1,0 +1,11 @@
+{
+  "name": "council-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\""
+  }
+}
