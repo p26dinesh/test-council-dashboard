@@ -17,7 +17,8 @@ const SETTINGS = {
   test: {
     serverUrl:
       "https://script.google.com/macros/s/AKfycbzouC2CGCyJ6nfVmMVWTMyt0pGKpamGrkbYA2nrsVy_CmFdHW3PC75xvbY6RLtCAmXPCA/exec",
-    clientId: "1Qr1DtC2RTD1B7QOIUEf9iAuQz7_1DkVN5NDq5YHJh2_rf5Wcx5OeBDKh",
+    clientId:
+      "544022082622-ut5ie63h0827ki8ut6ue1em6t6q408ua.apps.googleusercontent.com",
     signInScript: GOOGLE_SIGN_IN,
   },
 
