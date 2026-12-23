@@ -72,7 +72,7 @@ function showProblem(err) {
   if (err.code === 'NOT_ALLOWED') {
     leave("This Google account isn't on the council list. Try another account, or ask an admin to add you.");
   } else if (err.code === 'UNAUTHENTICATED') {
-    leave('Your sign-in has expired. Please sign in again.');
+    leave("The server didn't accept your sign-in. Please sign in again. If this keeps happening, tell an admin.");
   } else {
     toast(err.message);
     root.replaceChildren(

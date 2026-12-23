@@ -3,7 +3,8 @@
 Sign-in, roles and a hello page for the Acads Council team. Task tracking comes next.
 Plain HTML and JavaScript on GitHub Pages, Google Apps Script as the server, Google Sheets as the data.
 
-- First time here: follow [SETUP.md](SETUP.md).
+- Setting it up, or moving it to new accounts: follow [SETUP.md](SETUP.md) in order.
+- Something broke: see the table at the end of [SETUP.md](SETUP.md#if-something-goes-wrong).
 - Try it with no accounts: `npm run dev`, then open http://localhost:8000.
 - Run the tests: `npm test`.
 
